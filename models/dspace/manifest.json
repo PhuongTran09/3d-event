@@ -1,0 +1,12 @@
+{
+  "objects": 45,
+  "cameras": 23,
+  "bytes": 8037068,
+  "extensions": [
+    "EXT_meshopt_compression",
+    "KHR_materials_clearcoat",
+    "KHR_materials_emissive_strength",
+    "KHR_texture_basisu"
+  ],
+  "gateOpeningM": 3.07
+}
